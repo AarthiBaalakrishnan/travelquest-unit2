@@ -1,0 +1,2 @@
+CREATE DATABASE travelquest_db;
+SHOW DATABASES;
