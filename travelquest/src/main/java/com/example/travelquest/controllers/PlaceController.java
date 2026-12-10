@@ -20,6 +20,10 @@ public class PlaceController {
     public List<Place> getAllPlaces() {
         return placeRepository.findAll();
     }
+    @GetMapping("/city/{city}")
+    public List<Place> getPlaceByCity(@PathVariable String city) {
+        return placeRepository.findByCityIgnoreCase(city);
+    }
     @GetMapping("/{id}")
     public ResponseEntity<Place> getPlaceById(@PathVariable Long id) {
         return placeRepository.findById(id)
