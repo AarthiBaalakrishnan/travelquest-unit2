@@ -7,4 +7,7 @@ import java.util.List;
 
 public interface PlaceRepository extends JpaRepository<Place, Long> {
     List<Place> findByCityIgnoreCase(String city);
+    List<Place> findByCityIgnoreCaseOrCountryIgnoreCase(
+            String city, String country
+    );
 }
