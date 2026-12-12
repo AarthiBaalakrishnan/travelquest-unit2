@@ -22,7 +22,10 @@ public class PlaceController {
     }
     @GetMapping("/city/{city}")
     public List<Place> getPlaceByCity(@PathVariable String city) {
-        return placeRepository.findByCityIgnoreCase(city);
+
+        return placeRepository.findByCityIgnoreCaseOrCountryIgnoreCase(
+                city, city
+        );
     }
     @GetMapping("/{id}")
     public ResponseEntity<Place> getPlaceById(@PathVariable Long id) {
