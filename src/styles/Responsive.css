@@ -1,0 +1,168 @@
+
+/* Main page layout */
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    box-sizing: border-box;
+    flex: 1;
+    text-align: center;
+}
+
+/* Page sections */
+main > section {
+    width: 100%;
+    margin: 0 auto 32px;
+}
+
+/* Consistent headings */
+main h1,
+main h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+main h3,
+main h4 {
+    text-align: center;
+}
+
+/* Paragraph readability */
+main p {
+    color: #1f2937;
+    line-height: 1.7;
+}
+
+/* City and attraction grids */
+.city-grid,
+.place-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 28px auto;
+    width: 100%;
+}
+
+/* Cards */
+.city-card,
+.place-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 22px;
+    border-radius: 14px;
+    background: #ffffff;
+    color: #1f2937;
+    border: 1px solid #dbe5e7;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    min-width: 0;
+}
+
+.city-card:hover,
+.place-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.13);
+}
+
+.city-card h2,
+.city-card h3,
+.place-card h2,
+.place-card h3 {
+    color: #164e63;
+}
+
+.city-card p,
+.place-card p {
+    color: #334155;
+    text-align: left;
+    width: 100%;
+}
+
+/* Attraction images */
+.place-card img,
+main section img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Buttons inside cards */
+.city-card button,
+.place-card button {
+    max-width: 100%;
+}
+
+/* Forms and search fields */
+main form {
+    width: 100%;
+    max-width: 600px;
+    margin: 24px auto;
+    text-align: left;
+}
+
+#place-search {
+    display: block;
+    max-width: 600px;
+    margin: 10px auto 24px;
+}
+
+/* Bucket list */
+main ul {
+    list-style: none;
+    padding: 0;
+    margin: 24px auto;
+    max-width: 850px;
+}
+
+main li {
+    background: #ffffff;
+    border: 1px solid #dbe5e7;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 18px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+main li h3 {
+    color: #164e63;
+    text-align: left;
+}
+
+/* Quiz controls */
+main select {
+    max-width: 350px;
+    margin: 12px auto 24px;
+}
+
+/* Responsive tablet */
+@media (max-width: 768px) {
+    main {
+        padding: 24px 18px;
+    }
+
+    .city-grid,
+    .place-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Responsive mobile */
+@media (max-width: 480px) {
+    main {
+        padding: 18px 12px;
+    }
+
+    .city-grid,
+    .place-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main li {
+        padding: 16px;
+    }
+}

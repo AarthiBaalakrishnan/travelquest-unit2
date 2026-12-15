@@ -11,6 +11,7 @@ const cities = [
                 questions: [
                     {
                         question: "Where is the Eiffel Tower?",
+                        category: "Geography",
                         options: [
                             "Paris",
                             "London",
@@ -21,6 +22,7 @@ const cities = [
                     },
                     {
                         question: "What is the Eiffel Tower made of?",
+                        category: "Landmarks",
                         options: [
                             "Wood",
                             "Iron",
