@@ -1,25 +1,39 @@
+
 .button {
-    background-color: #008080;
-    color: white;
-
-    border: none;
+    display: inline-block;
+    background-color: #0f766e;
+    color: #ffffff;
+    border: 2px solid #0f766e;
     border-radius: 8px;
-
-    padding: 12px 24px;
-
+    padding: 11px 24px;
     font-size: 16px;
-    font-weight: bold;
-
+    font-weight: 700;
     cursor: pointer;
-
-    transition: 0.3s;
+    transition: all 0.25s ease;
 }
 
 .button:hover {
-    background-color: #006666;
+    background-color: #115e59;
+    border-color: #115e59;
+    color: #ffffff;
     transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(15, 118, 110, 0.2);
 }
 
 .button:active {
     transform: translateY(0);
+}
+
+.button:focus-visible {
+    outline: 3px solid #d97706;
+    outline-offset: 3px;
+}
+
+.button:disabled {
+    background-color: #94a3b8;
+    border-color: #94a3b8;
+    color: #ffffff;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
 }

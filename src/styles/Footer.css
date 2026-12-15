@@ -1,17 +1,25 @@
+
 .footer {
-    background-color: #008080;
-    color: white;
+    background: linear-gradient(135deg, #164e63, #0f766e);
+    color: #ffffff;
     text-align: center;
-    padding: 20px;
-    margin-top: 40px;
+    padding: 22px 16px;
+    margin-top: auto;
 }
 
 .footer p {
+    color: #ffffff;
     margin: 5px 0;
-    font-size: 16px;
+    font-size: 15px;
 }
 
 .footer p:first-child {
-    font-weight: bold;
-    font-size: 18px;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 18px 12px;
+    }
 }

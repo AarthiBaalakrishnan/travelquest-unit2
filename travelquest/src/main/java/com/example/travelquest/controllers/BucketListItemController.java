@@ -40,6 +40,7 @@ public class BucketListItemController {
             item.setPlaceName(itemDetails.getPlaceName());
             item.setCity(itemDetails.getCity());
             item.setCountry(itemDetails.getCountry());
+            item.setVisited(itemDetails.isVisited());
 
             BucketListItem updatedItem = repository.save(item);
             return ResponseEntity.ok(updatedItem);

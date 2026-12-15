@@ -1,8 +1,12 @@
 import "../styles/Button.css";
 
-function Button({children, onClick}) {
+function Button({children, onClick, type = "button", disabled = false}) {
     return(
-        <button className="button" onClick={onClick}>
+        <button className="button"
+                type={type}
+                onClick={onClick}
+                disabled={disabled}
+        >
             {children}
         </button>
     );

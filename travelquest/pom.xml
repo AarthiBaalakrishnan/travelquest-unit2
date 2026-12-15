@@ -11,8 +11,8 @@
 	<groupId>com.example</groupId>
 	<artifactId>travelquest</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>TravelQuest</name>
+	<description>Travel exploration, quizzes, and bucket list application</description>
 	<url/>
 	<licenses>
 		<license/>

@@ -13,11 +13,13 @@ import java.util.List;
 public class PlaceController {
     private final PlaceRepository placeRepository;
     public PlaceController(PlaceRepository placeRepository) {
+
         this.placeRepository = placeRepository;
     }
 
     @GetMapping
     public List<Place> getAllPlaces() {
+
         return placeRepository.findAll();
     }
     @GetMapping("/city/{city}")
@@ -36,6 +38,7 @@ public class PlaceController {
 
     @PostMapping
     public Place createPlace(@RequestBody Place place) {
+
         return placeRepository.save(place);
     }
 
@@ -49,6 +52,7 @@ public class PlaceController {
             place.setCountry(placeDetails.getCountry());
             place.setDescription(placeDetails.getDescription());
             place.setImageUrl(placeDetails.getImageUrl());
+            place.setCategory(placeDetails.getCategory());
             Place updatedPlace = placeRepository.save(place);
             return ResponseEntity.ok(updatedPlace);
         })

@@ -15,6 +15,7 @@ public class Place {
     private String country;
     private String description;
     private String imageUrl;
+    private String category;
 
     public Place() {
 
@@ -62,5 +63,13 @@ public class Place {
 
     public void setImageUrl(String imageUrl) {
         this.imageUrl = imageUrl;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    public void setCategory(String category) {
+        this.category = category;
     }
 }
